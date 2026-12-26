@@ -153,7 +153,7 @@
         .role-body ul.highlights { list-style: none; }
         .role-body ul.highlights li { padding: 9px 0 9px 18px; position: relative; font-size: 13.5px; line-height: 1.55; border-top: 1px solid; }
         .role-body ul.highlights li:first-child { border-top: none; }
-        .role-body ul.highlights li::before { content: "?"; position: absolute; left: 0; top: 9px; font-size: 11px; }
+        .role-body ul.highlights li::before { content: "•"; position: absolute; left: 0; top: 9px; font-size: 11px; }
         .role-body ul.highlights li .num { font-weight: 700; }
 
         .star-panel { border-radius: 12px; padding: 22px; font-size: 13.5px; line-height: 1.6; }
@@ -307,7 +307,13 @@
         }
     </style>
     <link rel="stylesheet" href="../assets/css/theme-coastal-growth.css">
-</head>
+<style>
+.hero .jump{display:flex;flex-direction:column;gap:12px;padding:0;background:none;box-shadow:none}
+.jump a{padding:17px 20px;border-radius:12px;background:white;color:#163042;text-decoration:none;font:700 18px/1.3 Inter,sans-serif}
+.jump a:hover,.jump a:focus-visible{background:#fff3cb}.jump span{display:block;font-size:13px;color:#16625d;margin-top:5px}
+.timeline article{scroll-margin-top:22px}.hero .hero-text h1 .hl{white-space:normal;color:#ffdc91}.hero .hero-text h1 .hl::after{display:none}.hero{background:linear-gradient(125deg,#102c3c,#105466)}.hero::before{display:none}
+@media(max-width:700px){.role .role-header{flex-wrap:wrap;gap:12px}.role .role-header .ident{min-width:0}.role .role-header .co{overflow-wrap:anywhere}.role .role-body{grid-template-columns:minmax(0,1fr)}.hero .hero-text h1{font-size:34px}.hero .contact-row{flex-wrap:wrap}}
+</style></head>
 <body>
             <nav class="p-topbar" aria-label="Primary">
                 <div class="p-brand-wrap">
@@ -331,25 +337,24 @@
 
         <section class="hero">
             <div class="hero-text">
-                <div class="eyebrow">Resume &bull; Apr 2026</div>
-                <h1>13 years of <span class="hl">measurement infrastructure</span> for revenue and marketing teams.</h1>
-                <p class="lede">This page is the portfolio-ready version of my resume: the roles, the outcomes, and the systems work behind them. It is written to stay readable for marketing leadership while still showing how I think about measurement, attribution, and operations.</p>
+                <div class="eyebrow">Resume &bull; Dec 2026</div>
+                <h1>Marketing operations, analytics and <span class="hl">account strategy</span>.</h1>
+                <p class="lede">I help teams decide where to spend, which leads to prioritize and how to measure the results across locations. My work spans healthcare, B2B software, home services and public transit.</p>
                 <div class="hero-actions">
                     <a class="hero-btn primary" href="../assets/docs/steve-hill-resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume PDF</a>
-                    <a class="hero-btn secondary" href="../CaseStudies/index.html">Open Examples</a>
+                    <a class="hero-btn secondary" href="#rgm">View client work</a>
                 </div>
                 <div class="contact-row">
-                    <span><strong>Salt Lake City, UT</strong></span>
+                    <span><strong>Herriman, UT</strong></span>
                     <span>801-850-1253</span>
-                    <span>sthill01@gmail.com</span>
-                    <span>linkedin.com/in/sthill</span>
+                    <a href="mailto:sthill01@gmail.com" style="color:inherit">sthill01@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/sthill" style="color:inherit">LinkedIn</a>
                 </div>
             </div>
-            <div class="hero-stats">
-                <div class="hero-stat"><div class="v"><em>+250%</em></div><div class="l">Mid-Funnel Lift</div><div class="sub">Netgain, 6-product SaaS</div></div>
-                <div class="hero-stat"><div class="v"><em>&minus;60%</em></div><div class="l">CAC Reduction</div><div class="sub">Website Squirrel lead scoring</div></div>
-                <div class="hero-stat"><div class="v"><em>72<span style="font-size:18px">hrs/wk</span></em></div><div class="l">Reporting Eliminated</div><div class="sub">Foxit eSign Python ETL</div></div>
-                <div class="hero-stat"><div class="v"><em>3&times;</em></div><div class="l">ROI in a Quarter</div><div class="sub">Foxit unified data layer</div></div>
+            <div class="hero-stats jump">
+                <a href="#ihs">Budget planning <span>Intermountain Home Services &rarr;</span></a>
+                <a href="#healthicity">Healthcare marketing <span>Healthicity &rarr;</span></a>
+                <a href="#rgm">Account expansion <span>RGM Group &rarr;</span></a>
             </div>
         </section>
 
@@ -419,10 +424,23 @@
             <div class="section-head">
                 <div class="eyebrow">Role-by-Role Timeline</div>
                 <h2>The work, in sequence.</h2>
-                <p>Each role is styled in the visual language of the company it was built for. Every STAR snapshot below is a signature story from that engagement.</p>
+                <p>Selected projects, decisions and outcomes from my work in marketing and analytics.</p>
             </div>
             <div class="timeline">
 
+                <article class="role r-lt" id="ihs">
+                    <div class="role-header">
+                        <div class="ident"><div class="tag">IH</div><div><div class="co">Intermountain Home Services</div>
+                        <div class="tagline">Marketing Operations and Analytics Manager</div></div></div>
+                        <div class="dates">May 2026 &rarr; Nov 2026</div>
+                    </div>
+                    <div class="role-body">
+                        <div><p class="lede">I led campaign operations, attribution reviews, spending analysis and reporting coordination across a group of home services brands.</p>
+                        <ul class="highlights"><li>Built a budget planning model and prepared a leadership review that separated prior spending from proposed allocations.</li><li>Developed campaign checklists, training materials and tracking requirements for launch reviews.</li><li>Worked with technical teams to clarify KPI definitions and reconcile source differences.</li></ul></div>
+                        <div class="star-panel"><div class="star-label">Decision support</div>
+                        <div class="star-headline">Should every brand use the same spending mix?</div><p>I compared lead patterns and asked how new customers and existing memberships affected demand. That gave leaders a way to question a proposed allocation before adopting it across brands.</p></div>
+                    </div>
+                </article>
                 <!-- Independent Trading Venture -->
                 <article class="role r-ivt">
                     <div class="role-header">
@@ -465,7 +483,7 @@
                             <div class="tag">UTA</div>
                             <div>
                                 <div class="co">Utah Transit Authority</div>
-                                <div class="tagline">Operations Analytics, Project Engagement</div>
+                                <div class="tagline">Fare Analyst, Project Engagement</div>
                             </div>
                         </div>
                         <div class="dates">Oct 2024 &rarr; Jan 2025</div>
@@ -503,7 +521,7 @@
                                 <div class="tagline">Director of Growth &amp; Marketing Data Analytics</div>
                             </div>
                         </div>
-                        <div class="dates">Apr 2023 &rarr; 2024</div>
+                        <div class="dates">Apr 2023 &rarr; Jan 2024</div>
                     </div>
                     <div class="title-row" style="padding: 0 34px 20px;"><h3>Lead scoring &amp; <em>behavioral segmentation</em> that cut CAC 60%+.</h3></div>
                     <div class="role-body">
@@ -598,7 +616,7 @@
                 </article>
 
                 <!-- Healthicity -->
-                <article class="role r-lt">
+                <article id="healthicity" class="role r-lt">
                     <div class="role-header">
                         <div class="ident">
                             <div class="tag">H</div>
@@ -668,7 +686,7 @@
                 </article>
 
                 <!-- RGM -->
-                <article class="role r-lt">
+                <article id="rgm" class="role r-lt">
                     <div class="role-header">
                         <div class="ident">
                             <div class="tag">R</div>
@@ -677,7 +695,7 @@
                                 <div class="tagline">Director of Marketing Analytics &amp; Paid Media</div>
                             </div>
                         </div>
-                        <div class="dates">Dec 2012 &rarr; Aug 2015</div>
+                        <div class="dates">May 2012 &rarr; Aug 2016</div>
                     </div>
                     <div class="title-row" style="padding: 0 34px 20px;"><h3>Multi-touch attribution across $50M+ in agency media spend.</h3></div>
                     <div class="role-body">
@@ -693,13 +711,27 @@
                         </div>
                         <div class="star-panel">
                             <div class="star-label">Highlighted Story</div>
-                            <div class="star-headline">Built the MTA model that reframed 70% of marketing ROI.</div>
+                            <div class="star-headline">How a longer view helped expand a client account.</div>
                             <p><strong>Situation.</strong> B2B SaaS client with 8-week cycle; last-touch attribution credited only the final touch, leaving the bulk of marketing spend undervalued.</p>
                             <p><strong>Action.</strong> Analyzed 2 years of deal data, tracking every touch through close. Built a linear multi-touch model validated against time-decay and position-based alternatives, stress-tested for edge cases, delivered with 95% CIs and documented assumptions.</p>
-                            <p><strong>Result.</strong> Full-funnel marketing now credited with <strong>70% of revenue impact</strong> (vs. 20% last-touch). Budget allocation <strong>+18%</strong>. Sales and marketing aligned on attribution credibility. Client expanded relationship into content marketing + ABM.</p>
+                            <p><strong>Result.</strong> Sales and marketing aligned on how to assign credit. The client expanded the engagement into content marketing and account-based marketing.</p>
                         </div>
                     </div>
                 </article>
+                <article class="role r-lt" id="carat">
+                    <div class="role-header">
+                        <div class="ident"><div class="tag">CA</div><div><div class="co">Carat</div>
+                        <div class="tagline">Strategic Marketing Associate, MBA Internship</div></div></div>
+                        <div class="dates">Jan 2014 &rarr; Nov 2014</div>
+                    </div>
+                    <div class="role-body">
+                        <div><p class="lede">Completed a strategy internship in Bogotá, Colombia during my MBA.</p>
+                        <ul class="highlights"><li>Improved dashboard reporting and supported business design projects.</li></ul></div>
+                        <div class="star-panel"><div class="star-label">Decision support</div>
+                        <div class="star-headline">Reporting for strategy teams</div><p>My work combined dashboard improvements with business design during an international placement.</p></div>
+                    </div>
+                </article>
+
 
             </div>
         </section>
@@ -714,19 +746,11 @@
                     <h3>Education</h3>
                     <div class="edu-item">
                         <div class="deg">MBA</div>
-                        <div class="inst">Pepperdine University &bull; Graziadio School of Business</div>
+                        <div class="inst">Pepperdine University &bull; Graziadio School of Business and Management &bull; 2017</div>
                     </div>
                     <div class="edu-item">
                         <div class="deg">BS, Business</div>
-                        <div class="inst">Argosy University</div>
-                    </div>
-                    <div class="edu-item">
-                        <div class="deg">AS, Business</div>
-                        <div class="inst">Utah Valley University</div>
-                    </div>
-                    <div class="edu-item">
-                        <div class="deg">In Progress</div>
-                        <div class="inst">Microsoft PL-300 (Power BI) &bull; Google Data Analytics</div>
+                        <div class="inst">Argosy University &bull; 2012</div>
                     </div>
                 </div>
                 <div class="panel">
