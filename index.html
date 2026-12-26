@@ -7,301 +7,138 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Steve Hill’s portfolio of marketing operations, healthcare lead management, account strategy and budget analysis. Explore a sample practice review and a complete résumé.">
-    <meta name="theme-color" content="#0F1B2D">
+    <meta name="theme-color" content="#fbf8ef">
     <meta property="og:title" content="Steve Hill - Marketing Operations, Analytics &amp; Account Strategy">
     <meta property="og:description" content="See how Steve Hill evaluates campaign spend, client growth and lead quality across brands.">
     <meta property="og:type" content="website">
     <title>Steve Hill &mdash; Marketing Operations, Analytics &amp; Account Strategy</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+Pro:wght@400;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/portfolio-base.css">
-    <style>
-        /* Portfolio cross-page topbar */
-        .p-topbar { background: #0B1422; color: #fff; padding: 11px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); font-family: 'Inter', -apple-system, sans-serif; position: relative; z-index: 100; }
-        .p-topbar .p-brand { font-family: 'Source Serif Pro', Georgia, serif; font-weight: 700; font-size: 15px; color: #fff; text-decoration: none; letter-spacing: -0.2px; }
-        .p-topbar .p-brand span { color: rgba(255,255,255,0.5); font-weight: 400; margin-left: 2px; }
-        .p-topbar .p-nav { display: flex; flex-wrap: wrap; gap: 26px; font-size: 13px; }
-        .p-topbar .p-nav a { color: rgba(255,255,255,0.65); text-decoration: none; font-weight: 500; transition: color 0.15s; }
-        .p-topbar .p-nav a:hover { color: #FFD77A; }
-        .p-topbar .p-nav a.active { color: #fff; font-weight: 600; }
-        @media (max-width: 720px) {
-            .p-topbar { flex-direction: column; gap: 10px; padding: 12px 20px; align-items: flex-start; }
-            .p-topbar .p-nav { flex-wrap: wrap; gap: 16px; }
-        }
-
-        :root {
-            --ink: #0F1B2D;
-            --paper: #F6F4EE;
-            --line: #E4E0D7;
-            --muted: #6E788C;
-            --netgain: #F26A2E;
-            --foxit: #FF5F00;
-            --uta: #0055A4;
-            --squirrel: #FF6B35;
-            --hc-amber: #FFB000;
-            --healthicity: #ff3d4d;
-            --healthicity-cyan: #00BCD4;
-            --intermountain-navy: #0F2A44;
-            --intermountain-gold: #D8A94B;
-            --ai: #2B8CBE;
-            --hl: #FFD77A;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Inter', -apple-system, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.5; }
-
-        .container { max-width: 1200px; margin: 0 auto; padding: 60px 40px; }
-
-        .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 80px; padding-bottom: 60px; border-bottom: 1px solid var(--line); }
-        .hero-text .eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; color: var(--muted); margin-bottom: 16px; }
-        .hero-text h1 { font-family: 'Source Serif Pro', serif; font-size: 52px; font-weight: 700; letter-spacing: -1.4px; line-height: 1.05; color: var(--ink); margin-bottom: 20px; }
-        .hero-text h1 span.hl { position: relative; white-space: nowrap; }
-        .hero-text h1 span.hl::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 14px; background: #FFD77A; z-index: -1; }
-        .hero-text p { font-size: 17px; color: var(--muted); margin-bottom: 28px; max-width: 500px; }
-        .meta-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
-        .meta-item .m-val { font-family: 'Source Serif Pro', serif; font-size: 32px; font-weight: 700; letter-spacing: -1px; color: var(--ink); }
-        .meta-item .m-lbl { font-size: 11px; color: var(--muted); font-weight: 500; margin-top: 4px; text-transform: uppercase; letter-spacing: 1.2px; }
-
-        .hero-visual { position: relative; height: 420px; }
-        .visual-card { position: absolute; width: 300px; padding: 20px; border-radius: 14px; box-shadow: 0 10px 35px rgba(15,27,45,0.18); transition: transform 0.3s; }
-        .visual-card:hover { transform: translateY(-4px) rotate(0deg) !important; }
-        .visual-card .swatch-row { display: flex; gap: 4px; margin-bottom: 12px; }
-        .visual-card .swatch { width: 10px; height: 10px; border-radius: 50%; }
-        .visual-card .vc-title { font-weight: 700; font-size: 13px; margin-bottom: 10px; }
-        .visual-card .vc-bars { display: flex; align-items: flex-end; gap: 6px; height: 80px; }
-        .visual-card .vc-bar { flex: 1; border-radius: 3px; }
-        .vc1 { top: 0; left: 20px; transform: rotate(-4deg); background: #F2FAFF; color: #163042; border: 1px solid #C7DEEE; }
-        .vc1 .swatch:nth-child(1) { background: var(--foxit); } .vc1 .swatch:nth-child(2) { background: #2B8CBE; } .vc1 .swatch:nth-child(3) { background: #38A169; }
-        .vc2 { top: 60px; right: 0; transform: rotate(3deg); background: white; border: 1px solid var(--line); }
-        .vc2 .swatch:nth-child(1) { background: var(--netgain); } .vc2 .swatch:nth-child(2) { background: #0F1B2D; } .vc2 .swatch:nth-child(3) { background: #FFE3D1; }
-        .vc3 { top: 190px; left: 30px; transform: rotate(2deg); background: #323232; color: white; border: 1px solid #ff3d4d; }
-        .vc3 .swatch:nth-child(1) { background: var(--healthicity); } .vc3 .swatch:nth-child(2) { background: #00BCD4; } .vc3 .swatch:nth-child(3) { background: #ff6575; }
-        .vc4 { top: 230px; right: 30px; transform: rotate(-3deg); background: #0B0B0B; border: 1px solid #FFB000; color: #FFB000; }
-        .vc4 .swatch:nth-child(1) { background: var(--hc-amber); } .vc4 .swatch:nth-child(2) { background: #3DD598; } .vc4 .swatch:nth-child(3) { background: #DA291C; }
-
-        .section-title { font-family: 'Source Serif Pro', serif; font-size: 32px; font-weight: 700; color: var(--ink); margin-bottom: 8px; letter-spacing: -0.8px; display: flex; align-items: baseline; gap: 14px; }
-        .section-title a.view-all { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--muted); text-decoration: none; font-weight: 500; transition: color 0.15s; }
-        .section-title a.view-all:hover { color: var(--ink); }
-        .section-sub { color: var(--muted); margin-bottom: 36px; font-size: 15px; }
-        .section-block { margin-bottom: 80px; }
-
-        .dash-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
-        .dash-card { text-decoration: none; color: inherit; border-radius: 18px; overflow: hidden; transition: transform 0.25s ease, box-shadow 0.25s ease; display: flex; flex-direction: column; min-height: 320px; }
-        .dash-card:hover { transform: translateY(-6px); }
-
-        .d-netgain { background: #0F1B2D; color: white; box-shadow: 0 4px 20px rgba(15,27,45,0.15); }
-        .d-netgain:hover { box-shadow: 0 14px 40px rgba(15,27,45,0.35); }
-        .d-netgain .card-header { padding: 24px 28px 18px; border-bottom: 3px solid var(--netgain); display: flex; align-items: center; gap: 12px; }
-        .d-netgain .logo-mark { width: 34px; height: 34px; background: var(--netgain); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px; }
-        .d-netgain .co-name { font-weight: 700; font-size: 17px; letter-spacing: -0.3px; }
-        .d-netgain .co-tag { font-size: 10px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1.5px; }
-        .d-netgain .card-body { padding: 22px 28px 26px; flex: 1; display: flex; flex-direction: column; }
-        .d-netgain .dash-title { font-size: 20px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
-        .d-netgain .dash-desc { font-size: 13.5px; color: rgba(255,255,255,0.7); line-height: 1.55; flex: 1; }
-        .d-netgain .card-footer { padding: 16px 28px; background: rgba(242,106,46,0.1); display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; }
-        .d-netgain .card-footer .cta { color: var(--netgain); font-weight: 600; }
-
-        .d-foxit { background: #F2FAFF; color: #163042; border: 1px solid #C7DEEE; }
-        .d-foxit .card-header { padding: 24px 28px 18px; display: flex; align-items: center; gap: 12px; background: #E3F1FB; border-bottom: 1px solid #C7DEEE; }
-        .d-foxit .logo-mark { width: 34px; height: 34px; background: var(--foxit); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px; color: white; font-family: 'Source Serif Pro', serif; }
-        .d-foxit .co-name { font-weight: 700; font-size: 17px; letter-spacing: -0.3px; }
-        .d-foxit .co-tag { font-size: 10px; color: #4E6880; text-transform: uppercase; letter-spacing: 1.5px; font-family: monospace; }
-        .d-foxit .card-body { padding: 22px 28px 26px; flex: 1; display: flex; flex-direction: column; }
-        .d-foxit .dash-title { font-size: 20px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
-        .d-foxit .dash-desc { font-size: 13.5px; color: #4E6880; line-height: 1.55; flex: 1; }
-        .d-foxit .card-footer { padding: 16px 28px; background: rgba(43,140,190,0.08); display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; border-top: 1px solid #C7DEEE; }
-        .d-foxit .card-footer .cta { color: var(--foxit); font-weight: 600; font-family: monospace; }
-
-        .d-uta { background: white; border: 1px solid var(--line); border-top: 6px solid var(--uta); color: var(--ink); }
-        .d-uta:hover { box-shadow: 0 14px 40px rgba(0,85,164,0.2); }
-        .d-uta .card-header { padding: 24px 28px 18px; display: flex; align-items: center; gap: 14px; border-bottom: 1px solid var(--line); }
-        .d-uta .seal { width: 44px; height: 44px; background: var(--uta); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; }
-        .d-uta .co-name { font-weight: 700; font-size: 17px; font-family: 'Source Serif Pro', serif; color: #002A52; }
-        .d-uta .co-tag { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 2px; }
-        .d-uta .card-body { padding: 22px 28px 26px; flex: 1; display: flex; flex-direction: column; }
-        .d-uta .dash-title { font-family: 'Source Serif Pro', serif; font-size: 20px; font-weight: 700; color: #002A52; margin-bottom: 8px; }
-        .d-uta .dash-desc { font-size: 13.5px; color: var(--muted); line-height: 1.55; flex: 1; }
-        .d-uta .card-footer { padding: 16px 28px; background: #F3F0E6; display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; }
-        .d-uta .card-footer .cta { color: var(--uta); font-weight: 600; }
-        .d-uta .card-footer .mark { display: inline-flex; align-items: center; gap: 4px; color: #DA291C; font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
-        .d-uta .card-footer .mark::before { content: ""; width: 5px; height: 5px; background: #DA291C; border-radius: 50%; }
-
-        .d-squirrel { background: #FFF5EF; border: 2px solid #1A1A1A; border-radius: 22px; box-shadow: 8px 8px 0 #1A1A1A; color: var(--ink); }
-        .d-squirrel:hover { transform: translate(-2px, -8px); box-shadow: 10px 14px 0 #1A1A1A; }
-        .d-squirrel .card-header { padding: 24px 28px 18px; display: flex; align-items: center; gap: 12px; }
-        .d-squirrel .logo-mark { width: 40px; height: 40px; background: var(--squirrel); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; color: white; transform: rotate(-6deg); box-shadow: 0 4px 12px rgba(255,107,53,0.25); position: relative; }
-        .d-squirrel .logo-mark::after { content: ""; position: absolute; width: 10px; height: 10px; background: #FFC857; border-radius: 50%; top: -3px; right: -3px; }
-        .d-squirrel .co-name { font-weight: 800; font-size: 17px; letter-spacing: -0.3px; }
-        .d-squirrel .co-tag { font-size: 10px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; }
-        .d-squirrel .card-body { padding: 8px 28px 26px; flex: 1; display: flex; flex-direction: column; }
-        .d-squirrel .dash-title { font-size: 20px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
-        .d-squirrel .dash-title em { font-style: normal; color: var(--squirrel); position: relative; }
-        .d-squirrel .dash-title em::after { content: ""; position: absolute; left: 0; right: 0; bottom: 1px; height: 8px; background: #FFC857; z-index: -1; }
-        .d-squirrel .dash-desc { font-size: 13.5px; color: var(--muted); line-height: 1.55; flex: 1; }
-        .d-squirrel .card-footer { padding: 16px 28px; background: white; border-top: 2px solid #1A1A1A; display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; border-radius: 0 0 20px 20px; }
-        .d-squirrel .card-footer .cta { color: var(--squirrel); font-weight: 700; }
-
-        .d-hc { background: #0B0B0B; color: #E8E8E8; border: 1px solid #FFB000; font-family: 'JetBrains Mono', monospace; }
-        .d-hc:hover { box-shadow: 0 14px 40px rgba(255,176,0,0.2); }
-        .d-hc .card-header { padding: 22px 28px 16px; border-bottom: 1px solid rgba(255,176,0,0.25); display: flex; align-items: center; gap: 12px; }
-        .d-hc .hc-mark { width: 34px; height: 34px; background: transparent; border: 1px solid #FFB000; color: #FFB000; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; letter-spacing: -0.5px; }
-        .d-hc .co-name { font-weight: 700; font-size: 15px; color: #FFB000; letter-spacing: 0.5px; }
-        .d-hc .co-tag { font-size: 10px; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 1.5px; }
-        .d-hc .card-body { padding: 20px 28px 24px; flex: 1; display: flex; flex-direction: column; }
-        .d-hc .dash-title { font-size: 18px; font-weight: 600; color: white; letter-spacing: -0.2px; margin-bottom: 8px; font-family: 'Inter', sans-serif; }
-        .d-hc .dash-desc { font-size: 13px; color: rgba(255,255,255,0.6); line-height: 1.55; flex: 1; font-family: 'Inter', sans-serif; }
-        .d-hc .card-footer { padding: 14px 28px; background: rgba(255,176,0,0.05); display: flex; justify-content: space-between; align-items: center; font-size: 11px; border-top: 1px solid rgba(255,176,0,0.15); }
-        .d-hc .card-footer .cta { color: #FFB000; font-weight: 600; }
-        .d-hc .card-footer .chip { background: rgba(61,213,152,0.12); color: #3DD598; padding: 3px 10px; border-radius: 3px; font-weight: 600; }
-
-        .d-healthicity { background: #323232; color: white; border: 1px solid #ff3d4d; }
-        .d-healthicity:hover { box-shadow: 0 14px 40px rgba(255,61,77,0.28); }
-        .d-healthicity .card-header { padding: 24px 28px 18px; border-bottom: 3px solid var(--healthicity); display: flex; align-items: center; gap: 12px; }
-        .d-healthicity .logo-mark { width: 34px; height: 34px; background: var(--healthicity); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px; }
-        .d-healthicity .co-name { font-weight: 700; font-size: 17px; letter-spacing: -0.3px; }
-        .d-healthicity .co-tag { font-size: 10px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1.5px; }
-        .d-healthicity .card-body { padding: 22px 28px 26px; flex: 1; display: flex; flex-direction: column; }
-        .d-healthicity .dash-title { font-size: 20px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
-        .d-healthicity .dash-desc { font-size: 13.5px; color: rgba(255,255,255,0.72); line-height: 1.55; flex: 1; }
-        .d-healthicity .card-footer { padding: 16px 28px; background: rgba(255,61,77,0.14); display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; }
-        .d-healthicity .card-footer .cta { color: var(--healthicity); font-weight: 600; }
-
-        .card-footer .metrics-chip { font-size: 11px; background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 20px; font-weight: 600; }
-        .d-uta .card-footer .metrics-chip { background: white; color: var(--muted); border: 1px solid var(--line); }
-        .d-squirrel .card-footer .metrics-chip { background: #FFF5EF; color: var(--ink); border: 1.5px solid #1A1A1A; font-weight: 700; }
-
-        /* Models section */
-        .model-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
-        .model-card { text-decoration: none; color: inherit; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; min-height: 220px; transition: transform 0.2s, box-shadow 0.2s; border: 1px solid var(--line); background: white; border-left: 4px solid var(--muted); }
-        .model-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(15,27,45,0.1); }
-        .model-card.m-netgain { border-left-color: var(--netgain); }
-        .model-card.m-foxit { border-left-color: var(--foxit); }
-        .model-card.m-uta { border-left-color: var(--uta); }
-        .model-card.m-squirrel { border-left-color: var(--squirrel); }
-        .model-card.m-healthicity { border-left-color: var(--healthicity); }
-        .model-card.m-hc { border-left-color: var(--hc-amber); }
-        .model-card.m-ai { border-left-color: var(--ai); }
-        .model-card.m-commonplace { border-left-color: #A99BFF; }
-        .model-card .m-header { padding: 20px 22px 8px; display: flex; align-items: center; gap: 10px; }
-        .model-card .m-badge { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); }
-        .model-card .m-body { padding: 4px 22px 20px; flex: 1; display: flex; flex-direction: column; }
-        .model-card h4 { font-family: 'Source Serif Pro', serif; font-size: 18px; font-weight: 700; letter-spacing: -0.4px; color: var(--ink); margin-bottom: 6px; line-height: 1.25; }
-        .model-card p { font-size: 13px; color: var(--muted); line-height: 1.5; flex: 1; }
-        .model-card .m-footer { padding: 0 22px 18px; font-size: 12px; color: var(--muted); font-weight: 500; display: flex; justify-content: space-between; align-items: center; }
-        .model-card .m-footer .cta { font-weight: 600; color: var(--ink); }
-
-        /* Career pieces section */
-        .career-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
-        .career-card { text-decoration: none; color: inherit; border-radius: 16px; overflow: hidden; padding: 34px 34px 30px; min-height: 240px; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.25s, box-shadow 0.25s; }
-        .career-card:hover { transform: translateY(-5px); }
-        .cc-accomplish { background: linear-gradient(140deg, #F5DEB3 0%, #FFD77A 100%); color: #0F1B2D; border: 1px solid #E4B86B; }
-        .cc-plan { background: linear-gradient(140deg, var(--intermountain-navy) 0%, #1B3A5D 100%); color: white; border: 1px solid #1B3A5D; }
-        .career-card .cc-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8; margin-bottom: 12px; }
-        .career-card h3 { font-family: 'Source Serif Pro', serif; font-size: 28px; font-weight: 700; letter-spacing: -0.6px; line-height: 1.1; margin-bottom: 14px; }
-        .career-card p { font-size: 14px; line-height: 1.55; opacity: 0.85; margin-bottom: 20px; flex: 1; }
-        .career-card .cc-cta { font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
-        .cc-plan .cc-eyebrow { color: var(--intermountain-gold); opacity: 1; }
-        .cc-plan .cc-cta { color: var(--intermountain-gold); }
-
-        .case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
-        .case-card { position: relative; overflow: hidden; text-decoration: none; color: inherit; border-radius: 18px; padding: 28px 30px; min-height: 250px; display: flex; flex-direction: column; gap: 12px; transition: transform 0.25s ease, box-shadow 0.25s ease; border: 1px solid var(--line); background: white; }
-        .case-card:hover { transform: translateY(-5px); }
-        .case-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--case-accent); }
-        .case-card .cs-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.8px; color: var(--case-accent); }
-        .case-card h3 { font-family: 'Source Serif Pro', serif; font-size: 27px; font-weight: 700; letter-spacing: -0.6px; line-height: 1.08; }
-        .case-card p { font-size: 14px; line-height: 1.55; color: inherit; opacity: 0.82; }
-        .case-card .cs-metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
-        .case-card .cs-pill { padding: 5px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; border: 1px solid currentColor; opacity: 0.9; }
-        .case-card .cs-cta { margin-top: 4px; font-size: 13px; font-weight: 700; color: var(--case-accent); }
-
-        .c-foxit { --case-accent: var(--foxit); background: linear-gradient(140deg, #F2FAFF 0%, #E3F1FB 100%); color: #163042; border-color: #C7DEEE; }
-        .c-foxit .cs-pill { border-color: rgba(31,79,104,0.14); background: rgba(255,255,255,0.74); }
-        .c-foxit .cs-cta { color: var(--foxit); }
-
-        .c-squirrel { --case-accent: var(--squirrel); background: #FFF5EF; border: 2px solid #1A1A1A; box-shadow: 6px 6px 0 #1A1A1A; color: var(--ink); }
-        .c-squirrel:hover { box-shadow: 8px 10px 0 #1A1A1A; transform: translate(-2px, -6px); }
-        .c-squirrel .cs-pill { border-color: #1A1A1A; background: white; }
-
-        .c-netgain { --case-accent: var(--netgain); background: linear-gradient(140deg, #FFF8F4 0%, #FFFFFF 100%); color: var(--ink); border-color: #F1DDD2; }
-        .c-netgain .cs-pill { border-color: #F3CDBA; background: #FFF1E8; }
-
-        .c-uta { --case-accent: var(--uta); background: linear-gradient(140deg, #FFFFFF 0%, #F6F8FB 100%); color: #10233C; border-color: #D7E1EE; }
-        .c-uta .cs-pill { border-color: #D7E1EE; background: #FFFFFF; }
-
-        footer.site-footer { margin-top: 80px; padding-top: 30px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
-        footer.site-footer a { color: var(--muted); text-decoration: underline; }
-
-        @media (max-width: 900px) {
-            .hero { grid-template-columns: 1fr; }
-            .hero-text h1 { font-size: 40px; }
-            .hero-visual { height: 360px; }
-            .dash-grid { grid-template-columns: 1fr; }
-            .case-grid { grid-template-columns: 1fr; }
-            .model-grid { grid-template-columns: 1fr; }
-            .career-grid { grid-template-columns: 1fr; }
-            .meta-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-    </style>
-    <link rel="stylesheet" href="assets/css/theme-coastal-growth.css">
-<style>
-.container{padding-top:36px}.hero.focus{background:linear-gradient(125deg,#102c3c,#105466);gap:42px;padding:44px;margin-bottom:48px}
-.focus:before{display:none}.focus .hero-text h1{font-size:clamp(36px,4.1vw,56px);color:white;text-wrap:balance}
-.focus .hero-text .eyebrow,.practice-label,.paths small{font:700 11px/1.55 Inter,sans-serif;letter-spacing:1.45px;text-transform:uppercase}
-.focus .hero-text .eyebrow{color:#9ee7da}.focus .hero-text p{color:#e0f1f3;line-height:1.62}
-.focus .action-link{background:#ffce76;color:#122f40;border:1px solid #ffce76}
-.focus .action-link.secondary{background:transparent;color:white;border:1px solid #9ac4ca}
-.focus .action-link:hover{background:white;color:#163042}
-.contact{margin-top:24px;font-size:13px;color:#d8ebee}.contact a{color:white;text-underline-offset:4px}
-.practice{border-radius:16px;background:#fbfcf9;color:#153444;padding:28px;box-shadow:0 15px 30px #061e2c35}
-.practice-label,.paths small{color:#12675e}.practice h2,.paths h3{font:700 26px/1.16 'Source Serif Pro',Georgia,serif;letter-spacing:-.45px;color:#143543;margin:9px 0 16px}
-.sites{display:flex;gap:6px;margin:0 0 20px}.sites button{border:1px solid #bdd1d3;border-radius:6px;padding:9px 12px;background:#fff;color:#174456;font:600 13px Inter,sans-serif;cursor:pointer}
-.sites button[aria-pressed=true]{background:#135860;color:white;border-color:#135860}.sites button:hover{outline:2px solid #529d97}
-.flow{display:grid;grid-template-columns:75px 1fr 30px;align-items:center;gap:12px;margin:13px 0;font-size:13px}
-.flow i{height:13px;border-radius:3px;background:linear-gradient(to right,#167d78 var(--w),#e0ecec var(--w))}.flow b{text-align:right;font-variant-numeric:tabular-nums}
-#advice{margin-top:20px;padding-top:15px;border-top:1px solid #c9dbdb;min-height:84px;font-size:14px;line-height:1.55}
-.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:22px}.paths article{border-top:3px solid #167d78;padding-top:18px;display:flex;flex-direction:column}
-.paths p{font-size:15px;color:#425864;line-height:1.6;margin-bottom:18px}.paths a{font-size:14px;font-weight:700;color:#12675e;margin-top:auto;text-underline-offset:4px}
-#work{scroll-margin-top:30px;margin-bottom:62px}
-@media(max-width:920px){.hero.focus,.paths{grid-template-columns:minmax(0,1fr)}.hero.focus{padding:28px;gap:25px}.container{padding:24px}.focus .hero-text p{max-width:none}}
-@media(max-width:560px){.container{padding:14px}.hero.focus{padding:23px 16px;border-radius:16px}.practice{padding:16px}.sites button{padding:9px;flex:1}.focus .hero-text p{font-size:15px}.contact{font-size:12px}.flow{gap:7px}.section-title{flex-wrap:wrap}}
-</style>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/ridgeline.css">
+    <link rel="canonical" href="https://stevehill.work/">
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-            <nav class="p-topbar" aria-label="Primary">
-                <div class="p-brand-wrap">
-            <a href="index.html" class="p-brand">Steve Hill <span>&middot; Portfolio</span></a>
-            <div class="p-brand-cta">Consulting, Contract, Employment &middot; <a href="tel:8018501253">801-850-1253</a></div>
-        </div>
-        <div class="p-nav">
-            <a href="index.html" aria-current="page">Home</a>
-            <a href="MOps/index.html">How I Work</a>
-            <a href="Dashboards/index.html">Dashboards</a>
-            <a href="Models/index.html">Marketing Models</a>
-            <a href="BIModels/index.html">BI Models</a>
-            <a href="MarketingAI/index.html">Marketing AI</a>
-            <a href="Blog/index.html">Blog</a>
-            <a href="CaseStudies/index.html">Examples</a>
-            <a href="Accomplishments/accomplishments.html">Resume</a>
-            
-        </div>
-    </nav>
-
-    <main id="main-content" class="container">
-        <header class="hero focus">
-            <div class="hero-text">
-                <div class="eyebrow">Steve Hill &nbsp; / &nbsp; Marketing operations &amp; analytics</div>
-                <h1>Where should the next marketing dollar go?</h1>
-                <p>I trace what happens between a first inquiry and a sale. I’ve used that work to guide client strategy at RGM, improve lead routing at Healthicity and plan spending across home services brands at IHS.</p>
-                <div class="action-row">
-                    <a class="action-link" href="#work">Explore my work &darr;</a>
-                    <a class="action-link secondary" href="Accomplishments/accomplishments.html">View résumé</a>
-                </div>
-                <div class="contact"><a href="mailto:sthill01@gmail.com">Email Steve</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/sthill">LinkedIn</a> &nbsp; / &nbsp; Herriman, UT</div>
-            </div>
-            <section class="practice" aria-label="Sample healthcare account review">
-                <div class="practice-label">Practice review &nbsp; / &nbsp; Illustrative data</div>
-                <h2>Which clinic needs more leads?</h2>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="mast">
+  <nav class="shell" aria-label="Primary">
+    <a class="brand" href="./" aria-current="page"><svg aria-hidden="true" width="43" height="34" viewBox="0 0 43 34"><circle cx="30" cy="9" r="8" fill="#ff602e"/><path fill="currentColor" d="M0 31 16 5l7 11 5-7 15 22H32l-5-8-5 8-6-10-6 10Z"/></svg>Steve Hill</a>
+    <a href="#work">Work</a><a href="#approach">Approach</a><a href="#library">Library</a>
+    <a href="Accomplishments/accomplishments.html">Résumé</a>
+    <a class="pill" href="mailto:sthill01@gmail.com">Contact <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main id="main-content">
+  <section class="intro">
+    <img src="assets/img/wasatch.svg" width="940" height="690" fetchpriority="high" alt="">
+    <div class="shell">
+      <p class="kicker">Marketing operations &amp; analytics</p>
+      <h1>Where should<br>your next marketing<br><em>dollar go?</em></h1>
+      <p class="lede">I’m Steve Hill. I follow the path from first inquiry to sale to find where teams lose customers and what to fix first.</p>
+      <div class="actions"><a class="pill" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="text" href="assets/docs/steve-hill-resume.pdf">Résumé PDF <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+  <section class="shell block" id="work">
+    <div class="title"><h2>Selected work</h2><a class="text" href="CaseStudies/index.html">More case studies ↗</a></div>
+    <div class="stories">
+      <a href="Accomplishments/accomplishments.html#rgm">
+        <div class="print purple"><svg viewBox="0 0 360 180" aria-hidden="true"><circle cx="90" cy="90" r="64" fill="#ff9770"/><g fill="none" stroke="#1c1d46" stroke-width="3"><ellipse cx="128" cy="90" rx="35" ry="66"/>
+<ellipse cx="137" cy="90" rx="37" ry="64"/>
+<ellipse cx="146" cy="90" rx="39" ry="62"/>
+<ellipse cx="155" cy="90" rx="41" ry="60"/>
+<ellipse cx="164" cy="90" rx="43" ry="58"/>
+<ellipse cx="173" cy="90" rx="45" ry="56"/>
+<ellipse cx="182" cy="90" rx="47" ry="54"/>
+<ellipse cx="191" cy="90" rx="49" ry="52"/>
+<ellipse cx="200" cy="90" rx="51" ry="50"/>
+<ellipse cx="209" cy="90" rx="53" ry="48"/>
+<ellipse cx="218" cy="90" rx="55" ry="46"/>
+<ellipse cx="227" cy="90" rx="57" ry="44"/>
+<ellipse cx="236" cy="90" rx="59" ry="42"/>
+<ellipse cx="245" cy="90" rx="61" ry="40"/></g><circle cx="244" cy="90" r="11" fill="#fffbe8"/></svg></div>
+        <small>RGM Group &nbsp; / &nbsp; Account strategy</small><h3>What brought the client in?</h3>
+        <p>I traced two years of deals through an eight-week sales cycle. The client expanded our work into content and account-based marketing.</p><b>Read the story ↗</b>
+      </a>
+      <a href="Dashboards/healthicity_lead_scoring.html">
+        <div class="print green"><svg viewBox="0 0 360 180" aria-hidden="true"><circle cx="70" cy="42" r="7" fill="#208877"/>
+<circle cx="92" cy="42" r="7" fill="#208877"/>
+<circle cx="114" cy="42" r="7" fill="#208877"/>
+<circle cx="136" cy="42" r="7" fill="#208877"/>
+<circle cx="158" cy="42" r="7" fill="#208877"/>
+<circle cx="180" cy="42" r="7" fill="#208877"/>
+<circle cx="202" cy="42" r="7" fill="#208877"/>
+<circle cx="224" cy="42" r="7" fill="#174a45"/>
+<circle cx="246" cy="42" r="7" fill="#174a45"/>
+<circle cx="268" cy="42" r="7" fill="#174a45"/>
+<circle cx="290" cy="42" r="7" fill="#fffbdf"/>
+<circle cx="70" cy="66" r="7" fill="#208877"/>
+<circle cx="92" cy="66" r="7" fill="#208877"/>
+<circle cx="114" cy="66" r="7" fill="#208877"/>
+<circle cx="136" cy="66" r="7" fill="#208877"/>
+<circle cx="158" cy="66" r="7" fill="#208877"/>
+<circle cx="180" cy="66" r="7" fill="#208877"/>
+<circle cx="202" cy="66" r="7" fill="#174a45"/>
+<circle cx="224" cy="66" r="7" fill="#174a45"/>
+<circle cx="246" cy="66" r="7" fill="#174a45"/>
+<circle cx="268" cy="66" r="7" fill="#fffbdf"/>
+<circle cx="290" cy="66" r="7" fill="#fffbdf"/>
+<circle cx="70" cy="90" r="7" fill="#208877"/>
+<circle cx="92" cy="90" r="7" fill="#208877"/>
+<circle cx="114" cy="90" r="7" fill="#208877"/>
+<circle cx="136" cy="90" r="7" fill="#208877"/>
+<circle cx="158" cy="90" r="7" fill="#208877"/>
+<circle cx="180" cy="90" r="7" fill="#174a45"/>
+<circle cx="202" cy="90" r="7" fill="#174a45"/>
+<circle cx="224" cy="90" r="15" fill="#ff532b"/>
+<circle cx="246" cy="90" r="7" fill="#fffbdf"/>
+<circle cx="268" cy="90" r="7" fill="#fffbdf"/>
+<circle cx="290" cy="90" r="7" fill="#fffbdf"/>
+<circle cx="70" cy="114" r="7" fill="#208877"/>
+<circle cx="92" cy="114" r="7" fill="#208877"/>
+<circle cx="114" cy="114" r="7" fill="#208877"/>
+<circle cx="136" cy="114" r="7" fill="#208877"/>
+<circle cx="158" cy="114" r="7" fill="#174a45"/>
+<circle cx="180" cy="114" r="7" fill="#174a45"/>
+<circle cx="202" cy="114" r="7" fill="#174a45"/>
+<circle cx="224" cy="114" r="7" fill="#fffbdf"/>
+<circle cx="246" cy="114" r="7" fill="#fffbdf"/>
+<circle cx="268" cy="114" r="7" fill="#fffbdf"/>
+<circle cx="290" cy="114" r="7" fill="#fffbdf"/>
+<circle cx="70" cy="138" r="7" fill="#208877"/>
+<circle cx="92" cy="138" r="7" fill="#208877"/>
+<circle cx="114" cy="138" r="7" fill="#208877"/>
+<circle cx="136" cy="138" r="7" fill="#174a45"/>
+<circle cx="158" cy="138" r="7" fill="#174a45"/>
+<circle cx="180" cy="138" r="7" fill="#174a45"/>
+<circle cx="202" cy="138" r="7" fill="#fffbdf"/>
+<circle cx="224" cy="138" r="7" fill="#fffbdf"/>
+<circle cx="246" cy="138" r="7" fill="#fffbdf"/>
+<circle cx="268" cy="138" r="7" fill="#fffbdf"/>
+<circle cx="290" cy="138" r="7" fill="#fffbdf"/></svg></div>
+        <small>Healthicity &nbsp; / &nbsp; Lead scoring</small><h3>Which leads need a call?</h3>
+        <p>I worked with Sales and Compliance on lead scoring, routing and nurture. Try a sample model to see how a lead’s score changes the follow-up.</p><b>Explore the dashboard ↗</b>
+      </a>
+      <a href="Accomplishments/accomplishments.html#ihs">
+        <div class="print peach"><svg viewBox="0 0 360 180" aria-hidden="true"><path d="M63 153v-33" stroke="#262342" stroke-width="17"/>
+<path d="M87 153v-54" stroke="#ee5125" stroke-width="17"/>
+<path d="M111 153v-44" stroke="#262342" stroke-width="17"/>
+<path d="M135 153v-78" stroke="#ee5125" stroke-width="17"/>
+<path d="M159 153v-69" stroke="#262342" stroke-width="17"/>
+<path d="M183 153v-88" stroke="#ee5125" stroke-width="17"/>
+<path d="M207 153v-113" stroke="#262342" stroke-width="17"/>
+<path d="M231 153v-92" stroke="#ee5125" stroke-width="17"/>
+<path d="M255 153v-100" stroke="#262342" stroke-width="17"/>
+<path d="M279 153v-130" stroke="#ee5125" stroke-width="17"/></svg></div>
+        <small>Intermountain Home Services &nbsp; / &nbsp; Planning</small><h3>Can we compare these brands?</h3>
+        <p>I reviewed what each brand counted as marketing spend and separated new customers from returning ones so leaders could compare budgets.</p><b>See the planning work ↗</b>
+      </a>
+    </div>
+  </section>
+  <section class="demo" id="approach"><div class="shell block">
+    <div><p class="kicker">My approach</p><h2>Which clinic needs more leads?</h2>
+    <p>Each clinic starts with 100 inquiries. I look for the biggest drop between steps before I change the budget.</p><p>Choose a clinic to see what I’d do next.</p></div>
+    <section class="practice" aria-label="Sample healthcare account review">
+                <div class="practice-label">Illustrative data</div>
                 <div class="sites" role="group" aria-label="Select a clinic">
                     <button type="button" aria-pressed="true">North</button><button type="button" aria-pressed="false">Central</button><button type="button" aria-pressed="false">South</button>
                 </div>
@@ -313,8 +150,8 @@
                     <div id="advice">North missed 40 of 100 inquiries. I’d check call coverage and callback times before buying more leads.</div>
                 </div>
             </section>
-        </header>
-        <script>
+  </div></section>
+  <script>
         (() => {
           const examples = [
             [[100,60,48,42],document.getElementById('advice').textContent],
@@ -333,301 +170,36 @@
           }));
         })();
         </script>
-        <section class="section-block" id="work" aria-labelledby="work-heading">
-            <h2 class="section-title" id="work-heading">Selected work</h2>
-            <div class="paths">
-                <article><small>01 &nbsp; / &nbsp; Account strategy</small><h3>What brought the client in?</h3>
-                <p>At RGM I compared two years of deals across an eight-week sales cycle. The client expanded our engagement into content and account-based marketing.</p><a href="Accomplishments/accomplishments.html#rgm">Read the client story &rarr;</a></article>
-                <article><small>02 &nbsp; / &nbsp; Healthcare marketing</small><h3>Which leads need a call?</h3>
-                <p>At Healthicity I worked on lead scoring, routing and nurture with Sales and Compliance. Explore a sample scoring model and see how lead quality changes follow-up.</p><a href="Dashboards/healthicity_lead_scoring.html">Explore lead scoring &rarr;</a></article>
-                <article><small>03 &nbsp; / &nbsp; Budget planning</small><h3>Can we compare these brands?</h3>
-                <p>At IHS I reviewed spending definitions, separated new and returning customer questions and built planning materials for leaders comparing brands.</p><a href="Accomplishments/accomplishments.html#ihs">See the planning work &rarr;</a></article>
-            </div>
-        </section>
-        <!-- DASHBOARDS SECTION -->
-        <section class="section-block">
-            <div class="section-title">Dashboards <a href="Dashboards/index.html" class="view-all">View all &rarr;</a></div>
-            <div class="section-sub">Six dashboards built in the visual language of the brands they support.</div>
-
-            <div class="dash-grid">
-                <a href="Dashboards/netgain_b2b_saas_midfunnel.html" class="dash-card d-netgain">
-                    <div class="card-header">
-                        <div class="logo-mark">N</div>
-                        <div>
-                            <div class="co-name">Netgain</div>
-                            <div class="co-tag">Revenue Operations</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <div class="dash-title">B2B SaaS Mid-Funnel</div>
-                        <div class="dash-desc">MQL &rarr; SQL &rarr; Opp conversion with multi-touch attribution across 6 products. &ldquo;Moments that Matter&rdquo; hero reflects 250% mid-funnel lift delivered through high-velocity testing.</div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="cta">Open dashboard &rarr;</span>
-                        <span class="metrics-chip">+250% lift</span>
-                    </div>
-                </a>
-
-                <a href="Dashboards/foxit_api_client_growth_funnel.html" class="dash-card d-foxit">
-                    <div class="card-header">
-                        <div class="logo-mark">F</div>
-                        <div>
-                            <div class="co-name">Foxit</div>
-                            <div class="co-tag">eSign Analytics</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <div class="dash-title">API Client Growth Funnel</div>
-                        <div class="dash-desc">Trial &rarr; Activated &rarr; Paid funnel with MRR waterfall and 12-month cohort retention. Dark dev-ops layout references the lifecycle trigger engine that freed 72 hrs/week.</div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="cta">&gt;_ open dashboard</span>
-                        <span class="metrics-chip">72 hrs/wk saved</span>
-                    </div>
-                </a>
-
-                <a href="Dashboards/uta_fare_revenue_elasticity.html" class="dash-card d-uta">
-                    <div class="card-header">
-                        <div class="seal">UTA</div>
-                        <div>
-                            <div class="co-name">Utah Transit Authority</div>
-                            <div class="co-tag">Market Analysis</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <div class="dash-title">Fare Revenue &amp; Elasticity</div>
-                        <div class="dash-desc">Revenue-vs-rider divergence, three-scenario fare projections, and price elasticity by rider segment. Policy-report layout for $300M+ annual fare revenue analysis.</div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="cta">View report &rarr;</span>
-                        <span class="mark">Internal report</span>
-                    </div>
-                </a>
-
-                <a href="Dashboards/website_squirrel_lead_segmentation_cac.html" class="dash-card d-squirrel">
-                    <div class="card-header">
-                        <div class="logo-mark">S</div>
-                        <div>
-                            <div class="co-name">Website Squirrel</div>
-                            <div class="co-tag">Growth Analytics</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <div class="dash-title">Lead <em>Segmentation</em> &amp; CAC</div>
-                        <div class="dash-desc">A-D tiered lead scoring with segment CAC, channel-level efficiency, and tier-by-tier close-rate visibility. Driving 60%+ CAC reduction through better targeting and routing.</div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="cta">Open dashboard &rarr;</span>
-                        <span class="metrics-chip">60%+ CAC drop</span>
-                    </div>
-                </a>
-
-                <a href="Dashboards/healthicity_lead_scoring.html" class="dash-card d-healthicity">
-                    <div class="card-header">
-                        <div class="logo-mark">H</div>
-                        <div>
-                            <div class="co-name">Healthicity</div>
-                            <div class="co-tag">Compliance &middot; Lead Scoring</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <div class="dash-title">Lead Scoring Framework</div>
-                        <div class="dash-desc">7-dimension HubSpot + Salesforce scoring model (A+&ndash;F) with tier conversion, firmographic heatmap, and first-conversion analysis. Drove 2&times; app-form conversion lift.</div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="cta">Open dashboard &rarr;</span>
-                        <span class="metrics-chip">2&times; conv. lift</span>
-                    </div>
-                </a>
-
-                <a href="Dashboards/hill_capital_quant_portfolio.html" class="dash-card d-hc">
-                    <div class="card-header">
-                        <div class="hc-mark">HC</div>
-                        <div>
-                            <div class="co-name">HILL CAPITAL RESEARCH</div>
-                            <div class="co-tag">quant_equity_book</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <div class="dash-title">Quantitative Equity Portfolio</div>
-                        <div class="dash-desc">Multi-strategy book - factor, momentum, mean-reversion, options income. Bloomberg-terminal-styled dashboard with live positions, strategy attribution, and risk exposures.</div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="cta">&gt; open_terminal</span>
-                        <span class="chip">LIVE</span>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <!-- PORTFOLIO SECTION -->
-        <section class="section-block">
-            <div class="section-title">Examples <a href="CaseStudies/index.html" class="view-all">View all &rarr;</a></div>
-            <div class="section-sub">Four concise STAR examples built for hiring teams and interview prep.</div>
-
-            <div class="case-grid">
-                <a href="CaseStudies/foxit_lifecycle_case_study.html" class="case-card c-foxit">
-                    <div class="cs-eyebrow">Foxit &bull; 4-product data layer</div>
-                    <h3>Unified the reporting layer and freed 72 hours a week.</h3>
-                    <p>Cross-system lifecycle infrastructure spanning product usage, billing, support, and marketing. Built so leadership could trust one view and the team could actually run experiments.</p>
-                    <div class="cs-metrics">
-                        <span class="cs-pill">72 hrs/wk saved</span>
-                        <span class="cs-pill">3x ROI</span>
-                        <span class="cs-pill">4 products</span>
-                    </div>
-                    <div class="cs-cta">Read the example &rarr;</div>
-                </a>
-
-                <a href="CaseStudies/website_squirrel_case_study.html" class="case-card c-squirrel">
-                    <div class="cs-eyebrow">Website Squirrel &bull; growth analytics</div>
-                    <h3>Cut lead CAC by 60%+ by scoring quality instead of volume.</h3>
-                    <p>Segmentation, scoring, and routing logic connected acquisition efficiency to lead quality and profit instead of stopping at top-of-funnel counts.</p>
-                    <div class="cs-metrics">
-                        <span class="cs-pill">60%+ CAC reduction</span>
-                        <span class="cs-pill">15 hrs/wk saved</span>
-                        <span class="cs-pill">15% YoY profit</span>
-                    </div>
-                    <div class="cs-cta">Read the example &rarr;</div>
-                </a>
-
-                <a href="CaseStudies/netgain_case_study.html" class="case-card c-netgain">
-                    <div class="cs-eyebrow">Netgain &bull; 6-product SaaS</div>
-                    <h3>Found the North Star inside a 30-touchpoint buyer journey.</h3>
-                    <p>Multi-touch attribution, scoring, and high-velocity testing around the moments that mattered most drove a 250% lift in the middle of the funnel.</p>
-                    <div class="cs-metrics">
-                        <span class="cs-pill">250% mid-funnel lift</span>
-                        <span class="cs-pill">15% qualified lead lift</span>
-                        <span class="cs-pill">30 touches avg.</span>
-                    </div>
-                    <div class="cs-cta">Read the example &rarr;</div>
-                </a>
-
-                <a href="CaseStudies/uta_case_study.html" class="case-card c-uta">
-                    <div class="cs-eyebrow">UTA &bull; BI + recovery analysis</div>
-                    <h3>Mapped ticket-machine failure paths and turned a reporting gap into an action queue.</h3>
-                    <p>Rebuilt rider purchase paths, ranked the failure sequences that mattered most, and clarified where support visibility was incomplete.</p>
-                    <div class="cs-metrics">
-                        <span class="cs-pill">$2.0M fare context</span>
-                        <span class="cs-pill">250+ TVMs</span>
-                        <span class="cs-pill">$15K recovery view</span>
-                    </div>
-                    <div class="cs-cta">Read the example &rarr;</div>
-                </a>
-            </div>
-        </section>
-
-        <!-- MODELS SECTION -->
-        <section class="section-block">
-            <div class="section-title">Marketing Models <a href="Models/index.html" class="view-all">View all &rarr;</a></div>
-            <div class="section-sub">The lifecycle, attribution, and lead-quality systems behind the dashboards.</div>
-
-            <div class="model-grid">
-                <a href="Models/netgain_marketing_model.html" class="model-card m-netgain">
-                    <div class="m-header"><span class="m-badge">Netgain</span></div>
-                    <div class="m-body">
-                        <h4>Multi-Touch Attribution &amp; Mid-Funnel Model</h4>
-                        <p>5-layer attribution stack across 6 products &mdash; first-touch, last-touch, linear. The pipeline behind the 250% mid-funnel lift.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">View model &rarr;</span></div>
-                </a>
-
-                <a href="Models/foxit_marketing_model.html" class="model-card m-foxit">
-                    <div class="m-header"><span class="m-badge">Foxit</span></div>
-                    <div class="m-body">
-                        <h4>Lifecycle Trigger Engine &amp; API Funnel</h4>
-                        <p>Trial &rarr; Activated &rarr; Paid trigger architecture. Freed 72 hours/week of manual ops work and powered MRR waterfall reporting.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">View model &rarr;</span></div>
-                </a>
-
-                <a href="BIModels/index.html" class="model-card m-uta">
-                    <div class="m-header"><span class="m-badge">BI Models</span></div>
-                    <div class="m-body">
-                        <h4>UTA + Hill Capital</h4>
-                        <p>The non-marketing BI work now lives in a dedicated section so the marketing-model pages stay focused on marketing operations and growth systems.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">Open BI models &rarr;</span></div>
-                </a>
-
-                <a href="Models/website_squirrel_marketing_model.html" class="model-card m-squirrel">
-                    <div class="m-header"><span class="m-badge">Website Squirrel</span></div>
-                    <div class="m-body">
-                        <h4>Behavioral Segmentation &amp; CAC Model</h4>
-                <p>Lead-scoring workflows turning behavioral and CRM signals into segment priorities and CAC visibility. Drove 60%+ CAC reduction.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">View model &rarr;</span></div>
-                </a>
-
-                <a href="Models/healthicity_marketing_model.html" class="model-card m-healthicity">
-                    <div class="m-header"><span class="m-badge">Healthicity</span></div>
-                    <div class="m-body">
-                        <h4>Lead Scoring Model &amp; Interactive Calculator</h4>
-                        <p>7-dimension HubSpot &rarr; Salesforce scoring with live calculator. Pick inputs, watch score + tier + routing decision update in real time.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">Try the calculator &rarr;</span></div>
-                </a>
-
-                <a href="MOps/index.html" class="model-card m-hc">
-                    <div class="m-header"><span class="m-badge">How I Work</span></div>
-                    <div class="m-body">
-                        <h4>How I Work</h4>
-                        <p>The role-specific page covering funnel tracking, attribution, integrations, call-center handoffs, and the metrics marketing leaders are likely to care about first.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">Open How I Work &rarr;</span></div>
-                </a>
-
-                <a href="MarketingAI/index.html" class="model-card m-ai">
-                    <div class="m-header"><span class="m-badge">Marketing AI</span></div>
-                    <div class="m-body">
-                        <h4>Marketing AI</h4>
-                        <p>How I use AI with dashboards, data extraction and cleaning, growth testing, prioritization, modeling, and Python-driven automations for fresher reporting.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">Open Marketing AI &rarr;</span></div>
-                </a>
-
-                <a href="Commonplace/index.html" class="model-card m-commonplace">
-                    <div class="m-header"><span class="m-badge">Knowledge Operations</span></div>
-                    <div class="m-body">
-                        <h4>Commonplace Knowledge Pipeline</h4>
-                        <p>A working capture-to-publish system for turning sources, notes, and Notion links into reusable knowledge. Includes search, topic filters, and browser-local persistence.</p>
-                    </div>
-                    <div class="m-footer"><span class="cta">Open the live demo &rarr;</span></div>
-                </a>
-            </div>
-        </section>
-
-        <!-- CAREER PIECES SECTION -->
-        <section class="section-block">
-            <div class="section-title">Work with me</div>
-            <div class="section-sub">Open to remote, hybrid and Utah-based opportunities.</div>
-
-            <div class="career-grid">
-                <a href="Accomplishments/accomplishments.html" class="career-card cc-accomplish">
-                    <div>
-                        <div class="cc-eyebrow">Career history</div>
-                        <h3>Resume</h3>
-                        <p>Explore my experience in account strategy, operations and analytics, or download the two-page PDF.</p>
-                    </div>
-                    <div class="cc-cta">Open resume &rarr;</div>
-                </a>
-
-                <a href="mailto:sthill01@gmail.com" class="career-card cc-plan">
-                    <div><div class="cc-eyebrow">Contact</div><h3>Talk through a role</h3>
-                    <p>Send the job description or the marketing question your team is working through.</p></div>
-                    <div class="cc-cta">Email Steve &rarr;</div>
-                </a>
-            </div>
-        </section>
-
+  <section class="shell block" id="library">
+    <div class="title"><h2>Project library</h2><a class="text" href="MOps/index.html">How I work ↗</a></div>
+    <div class="shelf"><a href="Dashboards/index.html">Dashboards ↗</a>
+<a href="Dashboards/netgain_b2b_saas_midfunnel.html">Netgain</a>
+<a href="Dashboards/foxit_api_client_growth_funnel.html">Foxit</a>
+<a href="Dashboards/uta_fare_revenue_elasticity.html">Utah Transit Authority</a>
+<a href="Dashboards/website_squirrel_lead_segmentation_cac.html">Website Squirrel</a>
+<a href="Dashboards/healthicity_lead_scoring.html">Healthicity</a>
+<a href="Dashboards/hill_capital_quant_portfolio.html">Hill Capital</a></div>
+<div class="shelf"><a href="CaseStudies/index.html">Case studies ↗</a>
+<a href="CaseStudies/foxit_lifecycle_case_study.html">Foxit lifecycle</a>
+<a href="CaseStudies/website_squirrel_case_study.html">Acquisition costs</a>
+<a href="CaseStudies/netgain_case_study.html">Netgain buyer journey</a>
+<a href="CaseStudies/uta_case_study.html">Transit operations</a></div>
+<div class="shelf"><a href="Models/index.html">Marketing models ↗</a>
+<a href="Models/netgain_marketing_model.html">Netgain</a>
+<a href="Models/foxit_marketing_model.html">Foxit</a>
+<a href="Models/website_squirrel_marketing_model.html">Website Squirrel</a>
+<a href="Models/healthicity_marketing_model.html">Healthicity</a>
+<a href="BIModels/index.html">BI models</a></div>
+<div class="shelf"><a href="Blog/index.html">Field notes ↗</a>
+<a href="MarketingAI/index.html">Marketing AI</a>
+<a href="Commonplace/index.html">Commonplace book</a>
+<a href="Blog/index.html">Blog</a></div>
+  </section>
 </main>
+<footer><div class="shell block">
+  <p class="kicker">Herriman, Utah &nbsp; / &nbsp; Open to remote work</p>
+  <h2>Let’s talk <em>marketing.</em></h2>
+  <div class="actions"><a class="pill" href="mailto:sthill01@gmail.com">Email Steve ↗</a><a href="tel:8018501253">801-850-1253</a><a href="https://www.linkedin.com/in/sthill">LinkedIn ↗</a><a href="Accomplishments/accomplishments.html">Résumé ↗</a></div>
+</div></footer>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
